@@ -200,6 +200,8 @@ github.com/wailsapp/wails/v2 v2.17.2 h1:jhZKU2RGb9iX5R9ddfVtWeKqsb/iEDWbQwxS9eKo
 github.com/wailsapp/wails/v2 v2.17.2/go.mod h1:oj2ZhYZ3ob7KKOtmYtfm6v5pmacg8IKdA+qY2J1/iWQ=
 github.com/wailsapp/wails/v2 v2.17.3 h1:e/sfnaeYwiP2gzzz1mduIUvqyePuzaK1LnSu269JGsU=
 github.com/wailsapp/wails/v2 v2.17.3/go.mod h1:oj2ZhYZ3ob7KKOtmYtfm6v5pmacg8IKdA+qY2J1/iWQ=
+github.com/wailsapp/wails/v2 v2.17.4 h1:FOHslJInBrj5eMW3yDzufP7S6ZwGpLnxMOuu1bzCY8k=
+github.com/wailsapp/wails/v2 v2.17.4/go.mod h1:oj2ZhYZ3ob7KKOtmYtfm6v5pmacg8IKdA+qY2J1/iWQ=
 golang.org/x/crypto v0.1.0 h1:MDRAIl0xIo9Io2xV565hzXHw3zVseKrJKodhohM5CjU=
 golang.org/x/crypto v0.1.0/go.mod h1:RecgLatLF4+eUMCP1PoPZQb+cVrJcOPbHkTkbkB9sbw=
 golang.org/x/crypto v0.9.0 h1:LF6fAI+IutBocDJ2OT0Q1g8plpYljMZ4+lty+dsqw3g=
